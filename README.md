@@ -44,8 +44,8 @@ currently_hacking:
 ## 🖼️ Bing 每日一图
 
 <!-- BING:START -->
-[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
-> 2026-12-01 · 帝企鹅的家园（帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)）
+[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
+> 2026-12-02 · 瓦莱塔的黎明（瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)）
 <!-- BING:END -->
 
 ## 📦 $ ls ./projects
