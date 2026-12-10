@@ -44,8 +44,8 @@ currently_hacking:
 ## 🖼️ Bing 每日一图
 
 <!-- BING:START -->
-[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
-> 2026-12-09 · 历史的金色光芒（阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)）
+[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
+> 2026-12-10 · 荒野的呼吸（黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)）
 <!-- BING:END -->
 
 ## 📦 $ ls ./projects
