@@ -44,8 +44,8 @@ currently_hacking:
 ## 🖼️ Bing 每日一图
 
 <!-- BING:START -->
-[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
-> 2026-12-12 · 礼赞节日宠儿（一品红植株 (© egiadone/Getty Images)）
+[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
+> 2026-12-13 · 身形虽小，强健坚韧（夕阳下的冰岛马 (© Jude Limage/Getty Images)）
 <!-- BING:END -->
 
 ## 📦 $ ls ./projects
