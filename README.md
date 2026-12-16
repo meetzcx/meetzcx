@@ -44,8 +44,8 @@ currently_hacking:
 ## 🖼️ Bing 每日一图
 
 <!-- BING:START -->
-[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
-> 2026-12-16 · 白雪与山辉（日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)）
+[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
+> 2026-12-17 · 沿途皆是风景（第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)）
 <!-- BING:END -->
 
 ## 📦 $ ls ./projects
