@@ -44,8 +44,8 @@ currently_hacking:
 ## 🖼️ Bing 每日一图
 
 <!-- BING:START -->
-[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
-> 2026-12-19 · 黑白相映的冬天（两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)）
+[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
+> 2026-12-20 · 温暖极夜（哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)）
 <!-- BING:END -->
 
 ## 📦 $ ls ./projects
