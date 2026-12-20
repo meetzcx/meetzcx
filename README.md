@@ -44,8 +44,8 @@ currently_hacking:
 ## 🖼️ Bing 每日一图
 
 <!-- BING:START -->
-[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
-> 2026-12-20 · 温暖极夜（哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)）
+[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
+> 2026-12-21 · 班夫的美景（梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)）
 <!-- BING:END -->
 
 ## 📦 $ ls ./projects
