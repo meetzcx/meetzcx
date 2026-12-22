@@ -44,8 +44,8 @@ currently_hacking:
 ## 🖼️ Bing 每日一图
 
 <!-- BING:START -->
-[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
-> 2026-12-22 · 最长之夜的金色光芒（七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)）
+[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
+> 2026-12-23 · 披上璀璨灯饰（穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)）
 <!-- BING:END -->
 
 ## 📦 $ ls ./projects
