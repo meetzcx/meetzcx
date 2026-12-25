@@ -44,8 +44,8 @@ currently_hacking:
 ## 🖼️ Bing 每日一图
 
 <!-- BING:START -->
-[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
-> 2026-12-25 · 节日快乐！（冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)）
+[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
+> 2026-12-26 · 去户外透透气（峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)）
 <!-- BING:END -->
 
 ## 📦 $ ls ./projects
