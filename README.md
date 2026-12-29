@@ -44,8 +44,8 @@ currently_hacking:
 ## 🖼️ Bing 每日一图
 
 <!-- BING:START -->
-[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
-> 2026-12-29 · 初尝巧克力山（巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)）
+[![Bing 每日壁纸](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)](https://www.bing.com)
+> 2026-12-30 · 云端堡垒（卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)）
 <!-- BING:END -->
 
 ## 📦 $ ls ./projects
